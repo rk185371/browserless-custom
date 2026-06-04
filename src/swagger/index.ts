@@ -23,7 +23,7 @@ export default {
   },
   servers: [
     {
-      url: `https://chrome.browserless.io`,
+      url: `http://localhost:3939`,
       description: 'Demo server',
     },
   ],

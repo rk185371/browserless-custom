@@ -1,5 +1,5 @@
-ARG BASE_VERSION=1.60.1
-ARG BASE_REPO=browserless/base
+ARG BASE_VERSION=1.0
+ARG BASE_REPO=browserless-custom-base
 FROM ${BASE_REPO}:${BASE_VERSION}
 
 # Build Args

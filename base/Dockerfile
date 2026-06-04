@@ -1,9 +1,9 @@
-FROM ubuntu:lunar
+FROM ubuntu:24.04
 
-ENV NODE_VERSION v18.19.0
-ENV NVM_DIR /usr/src/.nvm
-ENV NODE_PATH $NVM_DIR/versions/node/$NODE_VERSION/bin
-ENV PATH $NODE_PATH:$PATH
+ENV NODE_VERSION=v24.13.0
+ENV NVM_DIR=/usr/src/.nvm
+ENV NODE_PATH=$NVM_DIR/versions/node/$NODE_VERSION/bin
+ENV PATH=$NODE_PATH:$PATH
 
 ARG BLESS_USER_ID=999
 
@@ -38,11 +38,9 @@ RUN apt-get -y -qq --no-install-recommends install \
   fonts-ubuntu \
   fonts-urw-base35 \
   fonts-wqy-zenhei \
-  gconf-service \
   git \
-  libappindicator1 \
   libappindicator3-1 \
-  libasound2 \
+  libasound2t64 \
   libatk-bridge2.0-0 \
   libatk1.0-0 \
   libc6 \
@@ -54,7 +52,6 @@ RUN apt-get -y -qq --no-install-recommends install \
   libgbm-dev \
   libgbm1 \
   libgcc1 \
-  libgconf-2-4 \
   libgdk-pixbuf2.0-0 \
   libglib2.0-0 \
   libgtk-3-0 \
