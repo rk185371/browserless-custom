@@ -203,7 +203,7 @@
     "@typescript-eslint/eslint-plugin": "^6.9.0",
     "@typescript-eslint/parser": "^6.9.0",
     "cross-env": "^7.0.3",
-    "env-cmd": "^10.0.0",
+    "env-cmd": "^11.0.0",
     "eslint": "^8.52.0",
     "eslint-plugin-import": "^2.29.0",
     "prettier": "^3.0.3",
