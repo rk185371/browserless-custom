@@ -1,4 +1,4 @@
-ARG BASE_VERSION=1.0
+ARG BASE_VERSION=latest
 ARG BASE_REPO=browserless-custom-base
 FROM ${BASE_REPO}:${BASE_VERSION}
 
