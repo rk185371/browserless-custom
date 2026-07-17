@@ -182,7 +182,7 @@
     "playwright-1.40": "npm:playwright-core@1.40.1",
     "playwright-core": "^1.41.1",
     "prom-client": "^15.0.0",
-    "puppeteer": "25.1.0",
+    "puppeteer": "25.3.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
     "queue": "^6.0.0",
