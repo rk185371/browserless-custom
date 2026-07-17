@@ -1,0 +1,27 @@
+services:
+  browserless:
+    networks:
+      - shared_net
+    container_name: dev-tools-browserless
+    image: browserless-custom:latest
+    restart: unless-stopped
+    environment:
+      - DEBUG=browserless*
+      - TZ=America/Chicago
+      - TOKEN=
+      - MAX_CONCURRENT_SESSIONS=10
+      - CONNECTION_TIMEOUT=30000
+      - MAX_QUEUE_LENGTH=10
+      - PREBOOT_CHROME=false
+      - DEFAULT_BLOCK_ADS=true
+      - PRINT_GET_STARTED_LINKS=false
+      - PRINT_NETWORK_INFO=false
+      - WORKSPACE_DELETE_EXPIRED=true
+    ports:
+      - "3939:3000"
+volumes:
+  some_bind_mount_storage: {}
+networks:
+  shared_net:
+    external: true
+    name: shared-network
