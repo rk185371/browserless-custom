@@ -3,7 +3,10 @@ services:
     networks:
       - shared_net
     container_name: dev-tools-browserless
+    build:
+      context: .
     image: browserless-custom:latest
+    pull_policy: never
     restart: unless-stopped
     environment:
       - DEBUG=browserless*
@@ -16,11 +19,13 @@ services:
       - DEFAULT_BLOCK_ADS=true
       - PRINT_GET_STARTED_LINKS=false
       - PRINT_NETWORK_INFO=false
-      - WORKSPACE_DELETE_EXPIRED=true
+      - DEFAULT_USER_DATA_DIR=/usr/src/app/user-data
+      - WORKSPACE_DELETE_EXPIRED=false
     ports:
       - "3939:3000"
-volumes:
-  some_bind_mount_storage: {}
+    volumes:
+      - ./_volumes/browserless-workspace:/usr/src/app/workspace
+      - ./_volumes/browserless-user-data:/usr/src/app/user-data
 networks:
   shared_net:
     external: true
